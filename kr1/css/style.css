@@ -1,0 +1,14 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+.block {
+    width: 150px;
+    height: 150px;
+    border: 1px solid black;
+}
+
+.block.active {
+    background-color: blue;
+}
